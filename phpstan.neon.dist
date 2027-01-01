@@ -1,0 +1,8 @@
+parameters:
+    level: 8
+    paths:
+        - admin/
+        - psr-4/
+        - solvebeam-iban-field-for-gravity-forms.php
+    scanDirectories:
+        - packages/pronamic/gravityforms

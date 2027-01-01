@@ -1,0 +1,35 @@
+{
+	"name": "@solvebeam/solvebeam-iban-field-for-gravity-forms",
+	"version": "1.0.0",
+	"description": "Adds an IBAN field to Gravity Forms that checks the country, length, format and check digits, and stores every IBAN in the same way.",
+	"author": "SolveBeam",
+	"license": "GPL-2.0-or-later",
+	"keywords": [
+		"solvebeam"
+	],
+	"homepage": "https://github.com/solvebeam/solvebeam-iban-field-for-gravity-forms#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/solvebeam/solvebeam-iban-field-for-gravity-forms.git"
+	},
+	"bugs": {
+		"url": "https://github.com/solvebeam/solvebeam-iban-field-for-gravity-forms/issues"
+	},
+	"devDependencies": {
+		"@playwright/test": "^1.66.1",
+		"@wordpress/e2e-test-utils-playwright": "^3.5.1",
+		"@wordpress/env": "^12.4.1",
+		"@wordpress/scripts": "^38.0.1",
+		"sharp": "^0.35.6"
+	},
+	"prettier": "@wordpress/prettier-config",
+	"scripts": {
+		"lint:js": "wp-scripts lint-js js scripts",
+		"lint:pkg-json": "wp-scripts lint-pkg-json",
+		"screenshots": "wp-scripts test-playwright --config scripts/screenshots/playwright.config.js && npm run screenshots:frame",
+		"screenshots:clean": "wp-env run cli wp eval-file wp-content/plugins/solvebeam-iban-field-for-gravity-forms-dev/scripts/screenshots/seed.php clean",
+		"screenshots:frame": "node scripts/screenshots/frame.js && node scripts/screenshots/optimize.js screenshot",
+		"screenshots:seed": "wp-env run cli wp eval-file wp-content/plugins/solvebeam-iban-field-for-gravity-forms-dev/scripts/screenshots/seed.php seed",
+		"test:integration": "wp-env run cli wp eval-file wp-content/plugins/solvebeam-iban-field-for-gravity-forms-dev/tests/integration.php --user=admin"
+	}
+}

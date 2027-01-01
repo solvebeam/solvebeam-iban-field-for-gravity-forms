@@ -1,0 +1,94 @@
+{
+	"name": "solvebeam/solvebeam-iban-field-for-gravity-forms",
+	"description": "Adds an IBAN field to Gravity Forms that checks the country, length, format and check digits, and stores every IBAN in the same way.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"autoload": {
+		"psr-4": {
+			"SolveBeam\\GravityFormsIbanField\\": "psr-4/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"SolveBeam\\GravityFormsIbanField\\Tests\\": "tests/"
+		}
+	},
+	"authors": [
+		{
+			"name": "SolveBeam",
+			"email": "info@solvebeam.com",
+			"homepage": "https://www.solvebeam.com/",
+			"role": "Developer"
+		},
+		{
+			"name": "Remco Tolsma",
+			"email": "info@remcotolsma.nl",
+			"homepage": "https://www.remcotolsma.nl/",
+			"role": "Developer"
+		}
+	],
+	"config": {
+		"allow-plugins": {
+			"automattic/jetpack-autoloader": true,
+			"composer/installers": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"phpstan/extension-installer": true
+		},
+		"platform": {
+			"php": "8.4"
+		},
+		"platform-check": false,
+		"sort-packages": true
+	},
+	"require": {
+		"php": "^8.4",
+		"automattic/jetpack-autoloader": "^6.0"
+	},
+	"require-dev": {
+		"composer/installers": "^2.4",
+		"globalcitizen/php-iban": "^5.0",
+		"phpstan/extension-installer": "^1.4",
+		"phpstan/phpstan": "^2.4",
+		"phpunit/phpunit": "^12.0",
+		"pronamic/gravityforms": "^3.3",
+		"rector/rector": "^2.9",
+		"roots/wordpress-no-content": "^7.2",
+		"solvebeam/wp-coding-standards": "^2.0.1",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-cli/dist-archive-command": "*",
+		"wp-cli/wp-cli-bundle": "*"
+	},
+	"extra": {
+		"installer-paths": {
+			"packages/{$vendor}/{$name}": [
+				"vendor:pronamic",
+				"vendor:solvebeam",
+				"vendor:wp-pay",
+				"woocommerce/action-scheduler"
+			]
+		},
+		"wp-slug": "solvebeam-iban-field-for-gravity-forms"
+	},
+	"scripts": {
+		"build": [
+			"rm -rf ./build/stage-1",
+			"rsync --recursive --verbose --exclude-from=.distignore --exclude=/vendor/ ./ ./build/stage-1/",
+			"composer install --no-dev --prefer-dist --optimize-autoloader --working-dir=./build/stage-1/",
+			"rsync --recursive --delete --delete-excluded --verbose --exclude-from=.distignore ./build/stage-1/ ./build/solvebeam-iban-field-for-gravity-forms/",
+			"vendor/bin/wp i18n make-pot ./build/solvebeam-iban-field-for-gravity-forms/ --slug=solvebeam-iban-field-for-gravity-forms",
+			"vendor/bin/wp i18n make-mo ./build/solvebeam-iban-field-for-gravity-forms/languages/",
+			"vendor/bin/wp dist-archive ./build/solvebeam-iban-field-for-gravity-forms/ --plugin-dirname=solvebeam-iban-field-for-gravity-forms --force"
+		],
+		"dist-archive": "wp dist-archive . --plugin-dirname=solvebeam-iban-field-for-gravity-forms",
+		"make-pot": [
+			"@build",
+			"rsync --recursive --delete --verbose ./build/solvebeam-iban-field-for-gravity-forms/languages/ ./languages/",
+			"vendor/bin/wp i18n update-po ./languages/solvebeam-iban-field-for-gravity-forms.pot"
+		],
+		"phpcs": "vendor/bin/phpcs",
+		"phpcbf": "vendor/bin/phpcbf",
+		"phpstan": "vendor/bin/phpstan analyse --memory-limit=-1",
+		"phpunit": "vendor/bin/phpunit",
+		"rector": "vendor/bin/rector"
+	}
+}

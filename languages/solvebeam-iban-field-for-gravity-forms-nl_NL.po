@@ -1,0 +1,79 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl_NL\n"
+"Language-Team: SolveBeam\n"
+"Last-Translator: SolveBeam\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2027-01-01 12:00+0000\n"
+"POT-Creation-Date: 2027-01-01T18:40:46+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Project-Id-Version: SolveBeam IBAN Field for Gravity Forms 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-iban-field-for-gravity-forms\n"
+"X-Domain: solvebeam-iban-field-for-gravity-forms\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: solvebeam-iban-field-for-gravity-forms.php:11
+msgid "SolveBeam IBAN Field for Gravity Forms"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: solvebeam-iban-field-for-gravity-forms.php:12
+msgid "https://www.solvebeam.com/wordpress/plugins/solvebeam-iban-field-for-gravity-forms/"
+msgstr "https://www.solvebeam.nl/wordpress/plugins/solvebeam-iban-field-for-gravity-forms/"
+
+#. Description of the plugin
+#: solvebeam-iban-field-for-gravity-forms.php:13
+msgid "Adds an IBAN field to Gravity Forms that checks the country, length, format and check digits, and stores every IBAN in the same way."
+msgstr "Voegt een IBAN-veld toe aan Gravity Forms dat het land, de lengte, de opbouw en de controlecijfers controleert, en elk IBAN op dezelfde manier bewaart."
+
+#. Author of the plugin
+#: solvebeam-iban-field-for-gravity-forms.php:18
+msgid "SolveBeam"
+msgstr "SolveBeam"
+
+#. Author URI of the plugin
+#: solvebeam-iban-field-for-gravity-forms.php:19
+msgid "https://www.solvebeam.com/"
+msgstr "https://www.solvebeam.nl/"
+
+#: admin/field-setting-countries.php:24
+#: psr-4/Plugin.php:182
+msgid "Accepted countries"
+msgstr "Geaccepteerde landen"
+
+#: admin/field-setting-countries.php:32
+msgid "All countries"
+msgstr "Alle landen"
+
+#: admin/field-setting-countries.php:33
+msgid "SEPA countries"
+msgstr "SEPA-landen"
+
+#: admin/field-setting-countries.php:34
+#: admin/field-setting-countries.php:38
+msgid "Selected countries"
+msgstr "Geselecteerde landen"
+
+#: psr-4/IbanField.php:39
+msgid "IBAN"
+msgstr "IBAN"
+
+#: psr-4/IbanField.php:48
+msgid "Allows users to enter an IBAN, which is checked before the form is submitted."
+msgstr "Laat gebruikers een IBAN invullen, dat wordt gecontroleerd voordat het formulier wordt verzonden."
+
+#: psr-4/IbanField.php:158
+#: psr-4/Plugin.php:212
+msgid "Please enter a valid IBAN."
+msgstr "Vul een geldig IBAN in."
+
+#: psr-4/IbanField.php:164
+msgid "An IBAN from this country is not accepted."
+msgstr "Een IBAN uit dit land wordt niet geaccepteerd."
+
+#: psr-4/Plugin.php:183
+msgid "Choose from which countries an IBAN is accepted. Choose SEPA if you collect by SEPA direct debit, for example."
+msgstr "Kies uit welke landen een IBAN wordt geaccepteerd. Kies bijvoorbeeld SEPA als je incasseert via SEPA-incasso."
