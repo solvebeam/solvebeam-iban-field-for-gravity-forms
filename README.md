@@ -9,6 +9,10 @@ Adds an IBAN field to Gravity Forms that checks the country, length, format and 
 
 [Download the latest version](https://github.com/solvebeam/solvebeam-iban-field-for-gravity-forms/releases/latest) or read more on [solvebeam.com](https://www.solvebeam.com/wordpress/plugins/solvebeam-iban-field-for-gravity-forms/) (English) or [solvebeam.nl](https://www.solvebeam.nl/wordpress/plugins/solvebeam-iban-field-for-gravity-forms/) (Dutch).
 
+## Subscription
+
+The code is open source, and a yearly subscription pays for use, development and support. It costs € 40 a year for one website, excluding VAT, and is available on [solvebeam.com](https://www.solvebeam.com/wordpress/plugins/solvebeam-iban-field-for-gravity-forms/) and [solvebeam.nl](https://www.solvebeam.nl/wordpress/plugins/solvebeam-iban-field-for-gravity-forms/). The GPL applies with or without a subscription.
+
 ## Screenshots
 
 | | |

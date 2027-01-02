@@ -29,6 +29,10 @@ This plugin is an add-on for [Gravity Forms](https://www.gravityforms.com/) and 
 
 This plugin is developed by SolveBeam and is not affiliated with or endorsed by Gravity Forms.
 
+== Subscription ==
+
+The code is open source, and a [yearly subscription](https://www.solvebeam.com/wordpress/plugins/solvebeam-iban-field-for-gravity-forms/) pays for use, development and support. The GPL applies with or without a subscription.
+
 == Installation ==
 
 1. Install and activate [Gravity Forms](https://www.gravityforms.com/).
